@@ -1,0 +1,19 @@
+# Node / Expo / TypeScript
+node_modules/
+dist/
+.expo/
+.expo-shared/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Entornos
+.env
+.env.*
+.env.local
+
+# Logs
+*.log
+
+# Carpeta de builds/export si la usas
+build/

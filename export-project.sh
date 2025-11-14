@@ -1,0 +1,25 @@
+#!/bin/bash
+# Script para exportar archivos del proyecto de forma alternativa
+
+echo "=== PORTAL FUZZER - EXPORT SCRIPT ==="
+echo ""
+echo "Total archivos en el proyecto:"
+find . -type f -not -path '*/node_modules/*' -not -path '*/.expo/*' -not -path '*/dist/*' -not -path '*/.git/*' -not -name '*.tar.gz' | wc -l
+echo ""
+echo "Archivos NUEVOS de seguridad (8):"
+echo "  1. components/TermsAndPrivacyModal.tsx"
+echo "  2. lib/ipAnonymization.ts"
+echo "  3. lib/securityHeaders.ts"
+echo "  4. supabase/functions/_shared/ipAnonymization.ts"
+echo "  5. supabase/functions/_shared/validation.ts"
+echo "  6. supabase/migrations/20251009163000_add_gdpr_compliance_fields.sql"
+echo "  7. SECURITY_AND_COMPLIANCE.md"
+echo "  8. CRITICAL_SECURITY_IMPLEMENTATION.md"
+echo ""
+echo "Archivos MODIFICADOS (6):"
+echo "  1. app/(tabs)/index.tsx"
+echo "  2. app/(tabs)/fuzzer.tsx"
+echo "  3. app/(tabs)/vuln-scanner.tsx"
+echo "  4. supabase/functions/port-scanner/index.ts"
+echo "  5. supabase/functions/web-fuzzer/index.ts"
+echo "  6. README.md"

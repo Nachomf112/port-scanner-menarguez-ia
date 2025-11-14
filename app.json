@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Portal Fuzzer - Menárguez_IA_Solutions",
+    "slug": "portal-fuzzer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "portalfuzzer",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.portalfuzzer.app"
+    },
+    "android": {
+      "package": "com.portalfuzzer.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#000000"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": ["expo-router", "expo-font", "expo-web-browser"],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "EXPO_PUBLIC_SUPABASE_URL": "https://xbtugjitpnkcucsiqzkw.supabase.co",
+      "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhidHVnaml0cG5rY3Vjc2lxemt3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTk5NzI1MTMsImV4cCI6MjA3NTU0ODUxM30.g36kqiu-gmkZW9B8U-vUn2eQvZ-9Uas7HOil_mI1NeI"
+    }
+  }
+}
