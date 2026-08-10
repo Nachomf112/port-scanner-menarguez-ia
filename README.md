@@ -1,6 +1,6 @@
-# Portal Fuzzer Mobile
+# Port Scanner & Web Fuzzer — Menarguez-IA Solutions
 
-**by Ignacio Menarguez | Menárguez_IA_Solutions**
+**by Ignacio Menarguez | Menarguez-IA Solutions**
 
 A professional-grade mobile security testing application for authorized penetration testing and vulnerability assessment.
 
@@ -30,7 +30,7 @@ Unauthorized access to computer systems is illegal under laws such as the Comput
 
 ## 🎯 Overview
 
-Portal Fuzzer is a comprehensive mobile application designed for security professionals to perform authorized security assessments on their own infrastructure or with explicit client authorization. The app features:
+Port Scanner & Web Fuzzer is a comprehensive mobile application designed for security professionals to perform authorized security assessments on their own infrastructure or with explicit client authorization. The app features:
 
 ### Two Core Tools
 
@@ -348,6 +348,6 @@ Always obtain proper authorization before conducting any security testing activi
 
 ---
 
-**Developed by Ignacio Menarguez | Menárguez_IA_Solutions**
+**Developed by Ignacio Menarguez | Menarguez-IA Solutions**
 
 **Remember: With great power comes great responsibility. Use ethically and legally.**
